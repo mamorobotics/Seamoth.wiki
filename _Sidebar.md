@@ -1,9 +1,9 @@
-> [Controller](/TheMagnificentMiles/seamoth/wiki/Controller)
+[Controller](/TheMagnificentMiles/seamoth/wiki/Controller)
 
-> [Motor](/TheMagnificentMiles/seamoth/wiki/Motor)
+[Motor](/TheMagnificentMiles/seamoth/wiki/Motor)
 
-> [Camera](/TheMagnificentMiles/seamoth/wiki/Camera)
+[Camera](/TheMagnificentMiles/seamoth/wiki/Camera)
 
-> [UI](/TheMagnificentMiles/seamoth/wiki/UI)
+[UI](/TheMagnificentMiles/seamoth/wiki/UI)
 
-> [DataConnection](/TheMagnificentMiles/seamoth/wiki/DataConnection)
+[DataConnection](/TheMagnificentMiles/seamoth/wiki/DataConnection)
