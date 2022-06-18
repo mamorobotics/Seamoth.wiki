@@ -1,4 +1,4 @@
-> [Controller](https://github.com/TheMagnificentMiles/seamoth/wiki/Controller)
+> [Controller](/TheMagnificentMiles/seamoth/wiki/Controller)
 
 > Motor
 
