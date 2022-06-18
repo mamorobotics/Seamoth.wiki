@@ -10,19 +10,7 @@ The controller class takes no inputs currently, and instead reads from the first
 
 These values are returned as a dictionary with the following values:
 
-`LeftJoystickX` `LeftJoystickY` `LeftThumb` 
-
-`RightJoystickX` `RightJoystickY` `RightThumb`
-
-`RightTrigger` `RightBumper`
-
-`LeftTrigger` `LeftBumper` 
-
-`Menu` `Start`
-
-`DpadX` `DpadY` 
-
-`A` `X` `Y` `B`
+`LeftJoystickX, LeftJoystickY, LeftThumb, RightJoystickX, RightJoystickY, RightThumb, RightTrigger, RightBumper, LeftTrigger, LeftBumper, Menu, Start, DpadX, DpadY, A, X, Y, B`
 
 
 
