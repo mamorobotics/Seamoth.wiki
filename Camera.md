@@ -1,5 +1,3 @@
-# Camera
-
 As with all other classes in this project, the controller object is instantiated by assigning it to an object such as:
 
 `camera = seamoth.Camera()`
