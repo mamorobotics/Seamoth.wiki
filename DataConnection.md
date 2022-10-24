@@ -10,7 +10,7 @@ Assigning your data connection to be a server is as simple as starting it as a s
 
 `connection.startServer(1111)`
 
-Starting the server requires an input of the port it will be listening and communicating through.
+Starting the server requires an input of the port it will be listening and communicating through. **THIS FUNCTION WILL CAUSE YOUR CODE TO HANG UNTIL A CONNECTION TO A CLIENT IS SECURED, USE ONLY AT THE START OF YOUR CODE.**
 
 Inputs:
 * Port (int)
