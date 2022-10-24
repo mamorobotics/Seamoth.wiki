@@ -10,6 +10,12 @@ The controller class takes in no inputs, and instead reads from the first camera
 
 These values are returned as a opencv image array.
 
+Inputs:
+* None
+
+Outputs:
+* Image (cv2 Image Array)
+
 ## Encoding
 
 In order to properly send an image over a network, compression and conversion of the camera data into a "sendable" byte array is required. Doing this is as simple as calling the `encode` function in the Camera class such as:
