@@ -14,9 +14,16 @@ These values are returned as a opencv image array.
 
 In order to properly send an image over a network, compression and conversion of the camera data into a "sendable" byte array is required. Doing this is as simple as calling the `encode` function in the Camera class such as:
 
-`seamoth.Camera.encode(image)`
+`seamoth.Camera.encode(image, quality)`
 
 Where image is the image you want to encode. The function is separated from the read class to allow for customization of the image before it is sent through the network.
+
+Inputs:
+* Image (cv2 Image Array)
+* Quality (Int)
+
+Outputs:
+* Image (Byte Array)
 
 ## Decoding
 
@@ -25,3 +32,10 @@ In order to properly read your encoded image from the network, decompression and
 `seamoth.Camera.decode(image)`
 
 Where image is the image you want to decode.
+
+Inputs:
+* Image (Byte Array)
+* Quality
+
+Outputs:
+* Image (cv2 Image Array)
